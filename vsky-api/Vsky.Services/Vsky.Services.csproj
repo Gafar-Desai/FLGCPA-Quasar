@@ -1,0 +1,76 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net7.0</TargetFramework>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <Compile Remove="Common\**" />
+      <Compile Remove="Companies\**" />
+      <Compile Remove="Contacts\**" />
+      <Compile Remove="Email\**" />
+      <Compile Remove="LeadActivityLogs\**" />
+      <Compile Remove="Leads\**" />
+      <Compile Remove="Organization\**" />
+      <Compile Remove="Peoples\**" />
+      <Compile Remove="ProjectActivities\**" />
+      <Compile Remove="ProjectEmployeeMapping\**" />
+      <Compile Remove="Projects\**" />
+      <Compile Remove="ProjectTasks\**" />
+      <Compile Remove="SetReminder\**" />
+      <Compile Remove="StoryBoards\**" />
+      <Compile Remove="Subscriptions\**" />
+      <Compile Remove="Transactions\**" />
+      <Compile Remove="WorkOrders\**" />
+      <EmbeddedResource Remove="Common\**" />
+      <EmbeddedResource Remove="Companies\**" />
+      <EmbeddedResource Remove="Contacts\**" />
+      <EmbeddedResource Remove="Email\**" />
+      <EmbeddedResource Remove="LeadActivityLogs\**" />
+      <EmbeddedResource Remove="Leads\**" />
+      <EmbeddedResource Remove="Organization\**" />
+      <EmbeddedResource Remove="Peoples\**" />
+      <EmbeddedResource Remove="ProjectActivities\**" />
+      <EmbeddedResource Remove="ProjectEmployeeMapping\**" />
+      <EmbeddedResource Remove="Projects\**" />
+      <EmbeddedResource Remove="ProjectTasks\**" />
+      <EmbeddedResource Remove="SetReminder\**" />
+      <EmbeddedResource Remove="StoryBoards\**" />
+      <EmbeddedResource Remove="Subscriptions\**" />
+      <EmbeddedResource Remove="Transactions\**" />
+      <EmbeddedResource Remove="WorkOrders\**" />
+      <None Remove="Common\**" />
+      <None Remove="Companies\**" />
+      <None Remove="Contacts\**" />
+      <None Remove="Email\**" />
+      <None Remove="LeadActivityLogs\**" />
+      <None Remove="Leads\**" />
+      <None Remove="Organization\**" />
+      <None Remove="Peoples\**" />
+      <None Remove="ProjectActivities\**" />
+      <None Remove="ProjectEmployeeMapping\**" />
+      <None Remove="Projects\**" />
+      <None Remove="ProjectTasks\**" />
+      <None Remove="SetReminder\**" />
+      <None Remove="StoryBoards\**" />
+      <None Remove="Subscriptions\**" />
+      <None Remove="Transactions\**" />
+      <None Remove="WorkOrders\**" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <PackageReference Include="MailKit" Version="4.3.0" />
+        <PackageReference Include="System.Linq.Dynamic.Core" Version="1.3.7" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\Vsky.Core\Vsky.Core.csproj" />
+        <ProjectReference Include="..\Vsky.Data\Vsky.Data.csproj" />
+        <ProjectReference Include="..\Vsky.Models\Vsky.Models.csproj" />
+    </ItemGroup>
+
+</Project>

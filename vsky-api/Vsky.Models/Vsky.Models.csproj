@@ -1,0 +1,39 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net7.0</TargetFramework>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <Compile Remove="Company.cs" />
+      <Compile Remove="CompanyContacts.cs" />
+      <Compile Remove="CompanyEmployeeMapping.cs" />
+      <Compile Remove="Lead.cs" />
+      <Compile Remove="LeadActivities.cs" />
+      <Compile Remove="LeadActivityLogs.cs" />
+      <Compile Remove="LeadStages.cs" />
+      <Compile Remove="Organization.cs" />
+      <Compile Remove="People.cs" />
+      <Compile Remove="PeopleSites.cs" />
+      <Compile Remove="Project.cs" />
+      <Compile Remove="ProjectActivity.cs" />
+      <Compile Remove="ProjectEmployeeMapping.cs" />
+      <Compile Remove="ProjectTask.cs" />
+      <Compile Remove="ScheduleTask.cs" />
+      <Compile Remove="SetReminder.cs" />
+      <Compile Remove="StoryBoard.cs" />
+      <Compile Remove="SubscriptionPlan.cs" />
+      <Compile Remove="TaskDocument.cs" />
+      <Compile Remove="Transaction.cs" />
+      <Compile Remove="WorkOrder.cs" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="7.0.15" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\Vsky.Core\Vsky.Core.csproj" />
+    </ItemGroup>
+
+</Project>

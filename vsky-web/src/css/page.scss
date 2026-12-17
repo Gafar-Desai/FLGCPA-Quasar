@@ -1,0 +1,53 @@
+.bg-color {
+  background-color: #f1f1f1;
+}
+
+.page-card{
+  background-color: #ffffff;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 20px;
+}
+
+.page-container {
+  margin: 0 auto;
+  padding: 20px 16px;
+}
+
+.page-body {
+  font-size: 15px;
+  color: #444;
+  line-height: 1.65;
+  margin-bottom: 10px;
+}
+
+.page-title {
+  font-size: 25px;
+  font-weight: 800;
+  color: #222;
+}
+
+.page-heading {
+  font-size: 22px;
+  font-weight: 700;
+  color: #222;
+  margin: 12px 0 10px;
+  line-height: 1.4;
+}
+
+.page-subheading {
+  font-size: 17px;
+  font-weight: 700;
+  color: #222;
+  margin: 16px 0 8px;
+}
+
+.link-orange {
+  color: #e07b2a;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+.link-orange:hover {
+  text-decoration: underline;
+}

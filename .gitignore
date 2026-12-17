@@ -1,0 +1,80 @@
+
+# ==========================================
+# .NET Core / ASP.NET Core
+# ==========================================
+**/bin/
+**/obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+
+# Configuration files containing environment-specific settings
+appsettings.*.json
+
+# ==========================================
+# Quasar / Vue / Node.js
+# ==========================================
+**/node_modules/
+**/dist/
+**/.quasar/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ==========================================
+# Environment variables and secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# Logs
+# ==========================================
+*.log
+vsky-api-run.log
+
+# ==========================================
+# IDE files
+# ==========================================
+.idea/
+*.swp
+*.swo
+*~
+
+# ==========================================
+# Operating system
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Build and publish output
+# ==========================================
+**/publish/
+
+# ==========================================
+# Generated files
+# ==========================================
+vsky-api/Vsky.Api/GeneratedFiles/
+vsky-api/Vsky.Api/App_Data/connection-status.json
+
+
+# ASP.NET Data Protection keys
+**/App_Data/DataProtectionKeys/
+
+# Deployment profiles (may contain credentials)
+**/Properties/PublishProfiles/*.pubxml
+
+# Runtime-generated data
+**/App_Data/
+
+# Application configuration
+**/appsettings.json
+**/appsettings.*.json
+
+# .NET User Secrets
+**/secrets.json

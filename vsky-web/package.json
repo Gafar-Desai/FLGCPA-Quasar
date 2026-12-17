@@ -1,0 +1,60 @@
+{
+  "name": "FLGACPA",
+  "version": "0.0.1",
+  "description": "FLGACPA",
+  "productName": "FLGACPA",
+  "author": "Sachin Bhanase",
+  "private": true,
+  "scripts": {
+    "start": "nps",
+    "test": "nps test",
+    "dev": "vue-cli-service serve"
+  },
+  "dependencies": {
+    "@quasar/extras": "^1.18.0",
+    "@vuelidate/core": "^2.0.3",
+    "@vuelidate/validators": "^2.0.4",
+    "@vueuse/core": "^10.7.2",
+    "@vueuse/head": "^2.0.0",
+    "aos": "^2.3.4",
+    "apexcharts": "^3.48.0",
+    "axios": "^1.6.5",
+    "big.js": "^6.2.1",
+    "date-fns": "^3.3.1",
+    "face-api.js": "^0.22.2",
+    "floating-vue": "^5.2.2",
+    "humanize-duration": "^3.31.0",
+    "install": "^0.13.0",
+    "lodash": "^4.17.21",
+    "material-icons": "^1.13.14",
+    "pinia": "^2.1.7",
+    "qs": "^6.11.2",
+    "quasar": "^2.19.3",
+    "quill-mention": "^4.1.0",
+    "vue": "^3.4.15",
+    "vue-currency-input": "^3.0.5",
+    "vue-i18n": "^9.9.0",
+    "vue-mentionable": "^0.2.4",
+    "vue-router": "^4.2.5",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@intlify/vite-plugin-vue-i18n": "^6.0.3",
+    "@quasar/app-vite": "^1.11.0",
+    "autoprefixer": "^10.4.17",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.4.0",
+    "eslint": "^8.56.0",
+    "eslint-config-standard": "^17.1.0",
+    "eslint-plugin-import": "^2.29.1",
+    "eslint-plugin-n": "^16.6.2",
+    "eslint-plugin-promise": "^6.1.1",
+    "eslint-plugin-vue": "^9.20.1",
+    "postcss": "^8.4.33"
+  },
+  "engines": {
+    "node": "^18 || ^16 || ^14.19",
+    "npm": ">= 6.13.4",
+    "yarn": ">= 1.21.1"
+  }
+}
